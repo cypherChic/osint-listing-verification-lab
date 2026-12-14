@@ -1,0 +1,36 @@
+{
+  "simulation": true,
+  "inventory": {
+    "source": "INV-001: fictional inventory card",
+    "model": "Northstar FieldScope 80",
+    "unit_serial": "DEMO-0427",
+    "unit_mark": "small triangular scratch below focus knob",
+    "box_mark": "blue star sticker"
+  },
+  "listings": [
+    {
+      "id": "L-01",
+      "source": "SRC-01: staged listing caption; no device label recorded",
+      "model": "Northstar FieldScope 80",
+      "unit_serial": null,
+      "unit_mark": null,
+      "box_mark": "blue star sticker"
+    },
+    {
+      "id": "L-02",
+      "source": "SRC-02: fictional transcription of a device label",
+      "model": "Northstar FieldScope 80",
+      "unit_serial": "DEMO-0931",
+      "unit_mark": null,
+      "box_mark": "blue star sticker"
+    },
+    {
+      "id": "L-03",
+      "source": "SRC-03: fictional transcription of a device label and condition note",
+      "model": "Northstar FieldScope 80",
+      "unit_serial": "DEMO-0427",
+      "unit_mark": "small triangular scratch below focus knob",
+      "box_mark": null
+    }
+  ]
+}

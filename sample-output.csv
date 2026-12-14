@@ -1,0 +1,4 @@
+listing,reference_source,listing_source,model,unit_serial,unit_mark,box_mark,assessment
+L-01,INV-001: fictional inventory card,SRC-01: staged listing caption; no device label recorded,consistent,not_observed,not_observed,consistent,insufficient_unit_evidence
+L-02,INV-001: fictional inventory card,SRC-02: fictional transcription of a device label,consistent,conflicting,not_observed,consistent,conflict_to_resolve
+L-03,INV-001: fictional inventory card,SRC-03: fictional transcription of a device label and condition note,consistent,consistent,consistent,not_observed,strong_lead_needs_verification
